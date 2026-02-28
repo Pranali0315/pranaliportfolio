@@ -17,7 +17,7 @@ const Projects = () => {
             description: 'An AI-powered conversational chatbot that engages users in meaningful discussions on philosophical topics, using the Stanford Encyclopedia of Philosophy for context-aware responses.',
             image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop',
             tech: ['Python', 'PyTorch', 'HuggingFace', 'PEFT', 'Web Scrapping'],
-            github: 'https://github.com/rushi15003/Philosopher_AI',
+            github: 'https://github.com/Pranali0315/Philosopher_AI',
         },
         {
             title: 'AI Powered Podcast Summarizer',
@@ -31,7 +31,7 @@ const Projects = () => {
             description: 'An AI chatbot that simplifies complex constitutional language, providing accurate, context-based answers for students and legal aspirants.',
             image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop',
             tech: ['RAG', 'Qdrant', 'Python', 'LLMs'],
-            github: 'https://github.com/rushi15003/RAG_Constitution_of_India'
+            github: 'https://github.com/Pranali0315/RAG_Constitution_of_India'
         },
         {
             title: 'Daily Research Digest',
@@ -39,13 +39,6 @@ const Projects = () => {
             image: 'https://images.unsplash.com/photo-1589254065878-42c9da997008?w=800&h=600&fit=crop',
             tech: ['Python', 'Langchain', 'LangGraph', 'APIs', 'Flask', 'Agentic AI'],
             github: 'https://github.com/rushi15003/Personal-Daily-Research-Digest'
-        },
-        {
-            title: 'Time Series Forecasting',
-            description: 'A project developed for the IITB EdTech Internship 2025 that addresses Time-Series Forecasting of Engagement Levels. The core objective is to build predictive models that forecast future student engagement by analyzing multimodal physiological and eye-tracking signals.',
-            image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=600&fit=crop',
-            tech: ['Python', 'LSTM', 'Transformer', 'PyTorch', 'Pandas', 'Plotly'],
-            github: 'https://github.com/rushi15003/Engagement-forecasting'
         },
     ];
 

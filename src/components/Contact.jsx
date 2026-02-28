@@ -4,35 +4,7 @@ import { Mail, Linkedin, Github, Phone } from 'lucide-react';
 
 const Contact = () => {
     const contactData = [
-        {
-            name: 'Rushikesh Sutar',
-            contacts: [
-                {
-                    icon: Mail,
-                    label: 'Email',
-                    value: 'rushisutar15@gmail.com',
-                    link: 'mailto:rushisutar15@gmail.com',
-                },
-                {
-                    icon: Linkedin,
-                    label: 'LinkedIn',
-                    value: 'Rushikesh Sutar',
-                    link: 'https://www.linkedin.com/in/rushikesh-sutar-3717b7238/',
-                },
-                {
-                    icon: Github,
-                    label: 'GitHub',
-                    value: '@rushikesh',
-                    link: 'https://github.com/rushi15003',
-                },
-                {
-                    icon: Phone,
-                    label: 'Phone',
-                    value: '+91-8767756335',
-                    link: 'tel:8767756335',
-                },
-            ],
-        },
+        
         {
             name: 'Pranali Patil',
             contacts: [
@@ -89,17 +61,20 @@ const Contact = () => {
                         Let's Collaborate
                     </h3>
                     <p className="text-text-body leading-relaxed max-w-3xl mx-auto">
-                        We're always excited to discuss new projects, innovative ideas, or opportunities
+                        I'm always excited to discuss new projects, innovative ideas, or opportunities
                         to be part of your vision. Feel free to reach out through any of the channels below.
                     </p>
                 </motion.div>
 
                 {/* Two Contact Information Blocks */}
-                <div className="grid md:grid-cols-2 gap-8">
+                <div className="grid md:grid-cols-2 gap-8 justify-items-center">
                     {contactData.map((person, personIndex) => (
                         <motion.div
                             key={personIndex}
-                            className="space-y-6"
+                            className={
+                                `space-y-6 flex flex-col items-center ` +
+                                (contactData.length === 1 ? 'md:col-span-2' : '')
+                            }
                             initial={{ opacity: 0, x: personIndex === 0 ? -50 : 50 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}

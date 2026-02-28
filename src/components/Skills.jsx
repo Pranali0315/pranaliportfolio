@@ -40,7 +40,6 @@ const Skills = () => {
                 'REST APIs',
                 'Docker',
                 'Git',
-                'CI/CD'
             ],
         },
     ];

@@ -4,16 +4,7 @@ import { Mail, Github } from 'lucide-react';
 
 const About = () => {
     const profiles = [
-        {
-            name: 'Rushikesh Sutar',
-            role: 'AI & ML Engineering Student',
-            initials: 'RS',
-            description: 'Passionate about building intelligent systems that solve real-world problems. Focused on generative AI, machine learning implementations, and scalable system design. Always exploring the latest advancements in AI technology.',
-            specializations: ['Generative AI', 'LLM-fine tuning', 'Agentic AI', 'System Design'],
-            email: 'rushisutar15@gmail.com',
-            github: 'https://github.com/rushi15003',
-            image: '/Rushikesh_Sutar_Photo.jpg',
-        },
+
         {
             name: 'Pranali Patil',
             role: 'AI & ML Engineering Student',
@@ -77,19 +68,20 @@ const About = () => {
                     viewport={{ once: true }}
                 >
                     <h2 className="text-4xl md:text-5xl font-bold mb-4">
-                        <span className="gradient-text">About Us</span>
+                        <span className="gradient-text">About Me</span>
                     </h2>
-                    <p className="text-text-body text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
-                        Meet the passionate AI and Machine Learning students driving innovation through collaboration
-                    </p>
+
                 </motion.div>
 
                 {/* Profile Cards */}
-                <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
+                <div className="grid md:grid-cols-2 gap-8 lg:gap-12 justify-items-center">
                     {profiles.map((profile, index) => (
                         <motion.div
                             key={index}
-                            className="glass-card p-8 md:p-10 rounded-3xl group hover:scale-[1.03] transition-all duration-300"
+                            className={
+                                `glass-card p-8 md:p-10 rounded-3xl group hover:scale-[1.03] transition-all duration-300 justify-self-center ` +
+                                (profiles.length === 1 ? 'md:col-span-2' : '')
+                            }
                             variants={cardVariants[index === 0 ? 'left' : 'right']}
                             initial="hidden"
                             whileInView="visible"
@@ -161,7 +153,7 @@ const About = () => {
                             {/* Connect Section */}
                             <div>
                                 <p className="text-text-heading font-semibold mb-3 text-center">
-                                    Connect:
+                                    Get in touch:
                                 </p>
                                 <div className="space-y-2">
                                     {/* Email */}

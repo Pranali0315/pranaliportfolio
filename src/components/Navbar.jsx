@@ -19,10 +19,7 @@ const Navbar = () => {
     ];
 
     const resumes = [
-        {
-            name: 'Rushikesh Sutar',
-            file: 'https://drive.google.com/file/d/1cv1fCU0pC-d_qFkG_uy-K5OXGcowxrcB/view?usp=sharing',
-        },
+
         {
             name: 'Pranali Patil',
             file: 'https://drive.google.com/file/d/1hSMmMaOgeN_foI73-M-nwvuUcNl-9s7U/view?usp=sharing',
@@ -58,10 +55,7 @@ const Navbar = () => {
         >
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex items-center justify-between h-20">
-                    {/* Logo */}
-                    <a href="#home" className="flex items-center space-x-2">
-                        <span className="text-2xl font-bold gradient-text">ModelMinds</span>
-                    </a>
+
 
                     {/* Desktop Navigation */}
                     <div className="hidden md:flex items-center space-x-8">
